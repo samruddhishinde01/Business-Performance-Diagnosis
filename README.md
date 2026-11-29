@@ -23,8 +23,6 @@ The objective was to analyze business and operational data, identify important p
 
 The project uses a 2026 consulting and professional-services dataset covering January to October 2026. The analysis uses transaction-level business data and a project master table.
 
-*Dataset source: Kaggle. Add the exact Kaggle dataset title and URL here before publishing if you are permitted to share the source link.*
-
 ## Analysis Highlights
 
 * Analyzed revenue, cost, profit, and profit margin.
