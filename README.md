@@ -68,7 +68,7 @@ The Power BI report contains three pages:
 
 ### Page 1 – Executive Overview
 
-![Executive Overview Dashboard](Dashboard_Page_1.png)
+![Executive Overview Dashboard](Screenshots/Dashboard_Page_1.png)
 
 ### Page 2 – Profitability & Operations
 
