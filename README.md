@@ -72,11 +72,11 @@ The Power BI report contains three pages:
 
 ### Page 2 – Profitability & Operations
 
-![Profitability & Operations Dashboard](Dashboard_Page_2.png)
+![Profitability & Operations Dashboard](Screenshots/Dashboard_Page_2.png)
 
 ### Page 3 – Insights & Analysis
 
-![Insights & Analysis Dashboard](Dashboard_Page_3.png)
+![Insights & Analysis Dashboard](Screenshots/Dashboard_Page_3.png)
 
 ## Conclusion
 
